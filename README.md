@@ -211,22 +211,22 @@ The application has been manually tested for the following workflows:
 
 ## 📸 Screenshots
 
-
 ### Login Page
-![Login Page](client/public/screenshots/login.png)
+![Login Page](client/public/screenshots/Login.png)
 
 ### Registration Page
-![Register Page](client/public/screenshots/register.png)
+![Register Page](client/public/screenshots/Register.png)
 
 ### Dashboard
-![Dashboard](client/public/screenshots/dashboard.png)
+![Dashboard](client/public/screenshots/Dashboard.png)
 
 ### Dashboard - Additional View
-![Dashboard Additional View](client/public/screenshots/dashboard2.png)
+![Dashboard Additional View](client/public/screenshots/Dashboard2.png)
 
-## Live Application
+## 🌐 Live Application
 
 [Open TaskFlow](https://task-flow-five-jet.vercel.app)
+
 
 ## 💡 Key Learning Outcomes
 
