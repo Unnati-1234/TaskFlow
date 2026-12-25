@@ -217,6 +217,9 @@ The application has been manually tested for the following workflows:
 ### Registration Page
 ![Register Page](client/public/screenshots/Register.png)
 
+### Forgot Password Page
+
+![Forgot Password Page](client/public/screenshots/Forgot_Password.png)
 ### Dashboard
 ![Dashboard](client/public/screenshots/Dashboard.png)
 
