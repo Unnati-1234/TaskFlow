@@ -9,17 +9,27 @@ const taskRoutes = require("./routes/taskRoutes");
 
 const app = express();
 
+const allowedOrigins = [
+  "http://localhost:5173",
+  "https://task-flow-five-jet.vercel.app",
+];
+
 app.use(
   cors({
-    origin: "http://localhost:5173",
+    origin: (origin, callback) => {
+      if (!origin || allowedOrigins.includes(origin)) {
+        callback(null, true);
+      } else {
+        callback(new Error("Not allowed by CORS"));
+      }
+    },
+    methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
+    allowedHeaders: ["Content-Type", "Authorization"],
   })
 );
+
 app.use(express.json());
 
-// Connect MongoDB
-
-
-// Welcome route
 app.get("/", (req, res) => {
   res.json({
     message: "Welcome to TaskFlow API!",
@@ -27,10 +37,7 @@ app.get("/", (req, res) => {
   });
 });
 
-// Authentication routes
 app.use("/api/auth", authRoutes);
-
-// Task routes
 app.use("/api/tasks", taskRoutes);
 
 const PORT = process.env.PORT || 5000;
