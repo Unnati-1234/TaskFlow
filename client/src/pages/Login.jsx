@@ -89,6 +89,11 @@ function Login() {
             </button>
           </div>
 
+<div className="forgot-password-row">
+  <Link to="/forgot-password">Forgot password?</Link>
+</div>
+
+
           <button type="submit" disabled={loading}>
             {loading ? "Signing in..." : "Sign in"}
           </button>
